@@ -1,4 +1,4 @@
-from sd import TutorBot
+from bot_logic import TutorBot
 
 VK_TOKEN = "vk1.a.RdVQCRoB7mB2XoD_fTsCPyesFpgAqyCmPQ6c0W7Xi0rmZyB5qivOKCVU0sUf_O3TOKtN5bWj6iWioj0f7OCLLavNZCtevqyTACOJfTTL6BnDw1Tp7LIVAenYjZPLkHL33HSCySOasL5EXNXpZHiDQ7Lx4WepjHvMwIju-Pr61s8YjMus88kDG-thtkdvg3yEVt0rTZvQ0LhEihWlVcGZfw"
 AI_TOKEN = "sk-or-vv-cd83b5736c548f458af4a5095e33f6cc9c2985f096e130805883bd694be2a66f"
